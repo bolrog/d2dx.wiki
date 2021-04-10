@@ -1,4 +1,5 @@
 Welcome to the D2DX documentation wiki.
 
-[[Command-line options|CommandLineOptions]]
-[[Adapted Resolutions]]
+Table of contents:
+- [[Command-line options|CommandLineOptions]]
+- [[Adapted Resolutions]]

@@ -24,7 +24,7 @@ Windowed/fullscreen mode can be switched at any time by pressing ALT-Enter.
   -dxnovsync
   ```
   
-#### In windowed mode, scale the size by 2 or 3:
+#### In windowed mode, scale the size by 2 or 3
   ```
   -dxscale2
   -dxscale3

@@ -1,4 +1,4 @@
-### To start the game with D2DX enabled
+#### To start the game with D2DX enabled
   ```
   Game.exe -3dfx
   ```

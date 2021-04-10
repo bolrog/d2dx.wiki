@@ -4,8 +4,6 @@
   ```
 Windowed/fullscreen mode can be switched at any time by pressing ALT-Enter.
 
-### Command-line options
-
 #### Hide the "D2DX" logo on the title screen
   ```
   -dxnologo

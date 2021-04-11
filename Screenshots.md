@@ -1,3 +1,14 @@
+# Anti-aliasing
+
+## FXAA enabled (default)
+![](https://github.com/bolrog/d2dx/blob/main/screenshots/d2dx_fxaa1.png)
+
+## FXAA disabled (-dxnoaa)
+![](https://github.com/bolrog/d2dx/blob/main/screenshots/d2dx_nofxaa1.png)
+
+
+# General comparison
+
 The following screenshots were taken with Diablo II LoD 1.13d.
 
 To accurately compare the image quality, make sure to view the screenshots on at least a 1920x1080 display.

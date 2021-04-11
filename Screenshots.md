@@ -1,10 +1,10 @@
 # Anti-aliasing
 
 ## FXAA enabled (default)
-![](https://github.com/bolrog/d2dx/blob/main/screenshots/d2dx_fxaa1.png)
+<img src="https://github.com/bolrog/d2dx/blob/main/screenshots/d2dx_fxaa1.png" width="387px">
 
 ## FXAA disabled (-dxnoaa)
-![](https://github.com/bolrog/d2dx/blob/main/screenshots/d2dx_nofxaa1.png)
+<img src="https://github.com/bolrog/d2dx/blob/main/screenshots/d2dx_nofxaa1.png" width="397px">
 
 
 # General comparison

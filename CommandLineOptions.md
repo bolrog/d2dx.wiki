@@ -29,6 +29,12 @@ Specifying -dxnoresmod will turn off the use of adapted resolutions, instead usi
   -dxnovsync
   ```
 Specifying -dxnovsync will render as fast as possible, but "tearing" might be visible. This should be especially useful on G-Sync/FreeSync displays.
+  
+#### Disable anti-aliasing
+  ```
+  -dxnoaa
+  ```
+Specifying -dxnoaa will turn off the default FXAA.
 
 #### In windowed mode, scale the size by 2 or 3
   ```

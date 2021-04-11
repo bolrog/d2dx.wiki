@@ -1,4 +1,6 @@
-D2DX will, by default, adapt the game resolution (on supported versions) in order to achieve **integer scaling** for the **sharpest visuals**.
+D2DX will, by default, use the built-in D2HD mod to adapt the game resolution to achieve **integer scaling** for the **sharpest visuals**.
+
+**Note: This feature is currently only supported on game versions 1.12, 1.13c and 1.13d.**
 
 The table below shows what in-game resolution will be used, both by default and with -dxnowide.
 

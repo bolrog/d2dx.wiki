@@ -12,10 +12,10 @@ To accurately compare the image quality, make sure to view the screenshots on at
 - [Screenshot 2](https://raw.githubusercontent.com/bolrog/d2dx/73239b9b5cd2017ea019515fa5248673cf2e8217/screenshots/d2dx_dxnowide2.png)
 - [Screenshot 3](https://raw.githubusercontent.com/bolrog/d2dx/73239b9b5cd2017ea019515fa5248673cf2e8217/screenshots/d2dx_dxnowide3.png)
 
-## Sven's Glide Wrapper (desktop resolution, 32-bit, supersampling)
+## Sven's Glide Wrapper (keepaspectratio, desktopresolution, 32-bit, supersampling, shader-gamma)
 
 - [Screenshot 1](https://raw.githubusercontent.com/bolrog/d2dx/73239b9b5cd2017ea019515fa5248673cf2e8217/screenshots/svens1.png)
 - [Screenshot 2](https://raw.githubusercontent.com/bolrog/d2dx/73239b9b5cd2017ea019515fa5248673cf2e8217/screenshots/svens2.png)
 - [Screenshot 3](https://raw.githubusercontent.com/bolrog/d2dx/73239b9b5cd2017ea019515fa5248673cf2e8217/screenshots/svens3.png)
 
-Note 2: I was unable to get the Windows 10 screenshot tool to work in fullscreen unless selecting "desktop resolution", which softens the image more than if it was not selected.
+Note: I was unable to get the Windows 10 screenshot tool to work in fullscreen unless checking "desktopresolution", which softens the image more than if it was not selected.

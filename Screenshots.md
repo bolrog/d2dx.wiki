@@ -1,12 +1,14 @@
+The following screenshots were taken with Diablo II LoD 1.13d.
+
 To accurately compare the image quality, make sure to view the screenshots on at least a 1920x1080 display.
 
-## D2DX 0.99.411 (default) on Diablo II LoD 1.13d
+## D2DX 0.99.411 (default) 
 
 - [Screenshot 1](https://raw.githubusercontent.com/bolrog/d2dx/73239b9b5cd2017ea019515fa5248673cf2e8217/screenshots/d2dx1.png)
 - [Screenshot 2](https://raw.githubusercontent.com/bolrog/d2dx/73239b9b5cd2017ea019515fa5248673cf2e8217/screenshots/d2dx2.png)
 - [Screenshot 3](https://raw.githubusercontent.com/bolrog/d2dx/73239b9b5cd2017ea019515fa5248673cf2e8217/screenshots/d2dx3.png)
 
-## D2DX 0.99.411 (-dxnowide) on Diablo II LoD 1.13d
+## D2DX 0.99.411 (-dxnowide)
 
 - [Screenshot 1](https://raw.githubusercontent.com/bolrog/d2dx/73239b9b5cd2017ea019515fa5248673cf2e8217/screenshots/d2dx_dxnowide1.png)
 - [Screenshot 2](https://raw.githubusercontent.com/bolrog/d2dx/73239b9b5cd2017ea019515fa5248673cf2e8217/screenshots/d2dx_dxnowide2.png)

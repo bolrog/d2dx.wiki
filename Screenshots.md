@@ -1,5 +1,7 @@
 # Anti-aliasing
 
+By default, D2DX applies FXAA to problematic edges (like sprites and walls). 
+
 ## FXAA enabled (default)
 <img src="https://github.com/bolrog/d2dx/blob/main/screenshots/d2dx_fxaa1.png" width="387px">
 

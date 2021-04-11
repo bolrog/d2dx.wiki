@@ -4,3 +4,4 @@ Table of contents:
 - [[Command-line options|CommandLineOptions]]
 - [[Adapted Resolutions]]
 - [[Screenshots]]
+- [[Configurator API]]

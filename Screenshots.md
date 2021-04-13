@@ -3,10 +3,10 @@
 By default, D2DX applies FXAA to problematic edges (like sprites, walls and shadows). 
 
 ## FXAA enabled (default)
-<img src="https://github.com/bolrog/d2dx/blob/main/screenshots/d2dx_fxaa1.png" width="387px">
+<img src="https://github.com/bolrog/d2dx/blob/main/screenshots/d2dx_fxaa1.png" width="602px">
 
 ## FXAA disabled (-dxnoaa)
-<img src="https://github.com/bolrog/d2dx/blob/main/screenshots/d2dx_nofxaa1.png" width="397px">
+<img src="https://github.com/bolrog/d2dx/blob/main/screenshots/d2dx_nofxaa1.png" width="602px">
 
 
 # General comparison

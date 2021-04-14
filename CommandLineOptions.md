@@ -4,6 +4,12 @@
   ```
 This is required to enable D2DX. Windowed/fullscreen mode can be switched at any time by pressing ALT-ENTER, but additionally specifying -w will enter windowed mode at startup.
 
+#### Disable cursor clipping
+  ```
+  -dxnoclipcursor
+  ``` 
+Specifying -dxnoclipcursor will allow the mouse cursor to go outside the game window while it's active.
+
 #### Hide the "D2DX" logo on the title screen
   ```
   -dxnologo

@@ -40,7 +40,8 @@ Specifying -dxnovsync will render as fast as possible, but "tearing" might be vi
   ```
   -dxnoaa
   ```
-Specifying -dxnoaa will turn off the default FXAA.
+Specifying -dxnoaa will turn off the default AA. Note that this barely makes a visible difference, as the AA used is very targeted at specific edges.
+
 
 #### In windowed mode, scale the size by 2 or 3
   ```
@@ -48,4 +49,22 @@ Specifying -dxnoaa will turn off the default FXAA.
   -dxscale3
   ```
 Specifying one of these options will scale the window by a factor of 2 or 3 respectively in windowed mode. If there isn't sufficient room (between the top of the taskbar and the top of the screen) the scale factor will be lowered.
+
+
+#### Allowing XP compatibility mode
+
+By default, D2DX either turns off or tells you to turn off OS compatibility modes. This is because they interfere with the modern APIs that D2DX uses for rendering, and it's usually NOT necessary to have compatibility modes enabled.
+
+For those who run mods that require XP compatibility mode, specifying -dxnocompatmodefix on the command-line will prevent D2DX from disabling it and from complaining.
+
+*Only use this option if absolutely necessary.*
+
+#### Using a cfg file
+
+As a convenience, command line options can be written in a text file with the name "d2dx.cfg" in the Diablo II folder. D2DX will then pick these up as if they were given on the command line.
+
+Example contents:
+```
+-dxnovsync -dxnologo
+```
 

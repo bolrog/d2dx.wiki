@@ -13,6 +13,7 @@ Enable with
 
 This is an early work in progress. Known bugs/limitations:
 - Only works on 1.12, 1.13c, 1.13d so far.
+- Perspective mode not supported.
 - Only extrapolates player position, so mobs, NPCs etc still move at 25 fps.
 - Will blow up with -dxnovsync. Don't use it without a framerate limiter.
 - Player-attached spells/auras will "jitter" in resolutions other than 960x540.

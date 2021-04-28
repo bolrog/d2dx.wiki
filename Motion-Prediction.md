@@ -24,3 +24,4 @@ Research needed going forward:
 - Find DrawImage/DrawShadow/DrawText in the other game versions for detouring.
 - Find unit structs in other game versions.
 - Predict motion of all units, not just the player.
+- Investigate if it's possible to inject predicted client side positions into D2Gfx, rather than moving the vertices in the renderer.

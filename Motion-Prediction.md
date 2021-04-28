@@ -2,6 +2,8 @@ This is an experimental feature that uses the high rendering rate achieved with 
 
 The result is an apparent rendering rate higher than 25 fps, so the "smoothness" is only limited by your machine.
 
+The method doesn't add any lag, but may mispredict the motion during 1/25th of a second, after which it tries to gradually compensate for the prediction error.
+
 Enable with 
 ```
 -dxtestmop
@@ -15,3 +17,7 @@ This is an early work in progress. Known bugs/limitations:
 - Merc portraits will "jitter".
 - Use at your own risk. Limited testing means it may crash the game, delete your save files, sell your computer on eBay etc.
 
+Research needed going forward:
+- Find DrawImage/DrawShadow/DrawText in the other game versions for detouring.
+- Find unit structs in other game versions.
+- Predict motion of all units, not just the player.

@@ -1,8 +1,10 @@
 This is an experimental feature that uses the high rendering rate achieved with the FPS fix to extrapolate player position between server updates.
 
-The result is an apparent rendering rate higher than 25 fps, so the "smoothness" is only limited by your machine.
-
 The method doesn't add any lag, but may mispredict the motion during 1/25th of a second, after which it tries to gradually compensate for the prediction error.
+
+The result is as if the game runs at a higher frame rate, the smoothness only being limited by your machine. It runs very nice at 120Hz.
+
+As far as I'm aware this has never been achieved before with Diablo II.
 
 Enable with 
 ```

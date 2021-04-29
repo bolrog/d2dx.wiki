@@ -12,6 +12,9 @@ Please report any issues you have!
 ### Known bugs/limitations (this is a work in progress!)
 - Works on 1.12, 1.13c, 1.13d and 1.14d so far.
 - Currently only the player (and screen) movement is extrapolated. Mobs, NPCs etc still move at 25 fps.
+- Automap "shakes".
+- The occasional letter in textboxes moves around a bit.
+- Doesn't work in "low quality" mode.
 - Don't use -dxnovsync unless you also have an external framerate limiter like RTSS.
 - Use at your own risk. Limited testing means it may crash the game, delete your save files, sell your computer on eBay etc.
 

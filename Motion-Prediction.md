@@ -7,6 +7,8 @@ Enable with
 -dxtestmop
 ```
 
+Please report any issues you have!
+
 ### Known bugs/limitations (this is a work in progress!)
 - Works on 1.12, 1.13c, 1.13d and 1.14d so far.
 - Currently only the player (and screen) movement is extrapolated. Mobs, NPCs etc still move at 25 fps.

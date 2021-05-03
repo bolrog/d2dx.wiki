@@ -5,4 +5,4 @@ Table of contents:
 - [[Adapted Resolutions]]
 - [[Screenshots]]
 - [[Configurator API]]
-- [[Motion Prediction ("high fps")|Motion Prediction]]
+- [[True high FPS rendering ("motion prediction")|Motion Prediction]]

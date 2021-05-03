@@ -1,6 +1,9 @@
-This is an experimental feature that extrapolates player position between server updates, giving "actual" higher than 25 fps in-game.
+Even with the familiar "fps fix" applied to Diablo II, the internal game logic only ticks at 25 fps.
 
-As far as I'm aware this has never been done before with Diablo II.
+Rendering at e.g. 120fps won't give a smoother experience normally.
+
+D2DX now has a new feature that predicts unit positions between logic updates, resulting in actual high fps rendering.
+(As far as I'm aware this has never been done before with Diablo II.)
 
 Enable with 
 ```

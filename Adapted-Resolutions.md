@@ -13,8 +13,8 @@ I've tried to support all the common monitor resolutions. If yours is missing, o
 | Desktop/Monitor | In-game default | -dxnowide |
 |-----------------|-----------------|-----------|
 | 1280x720        | 1280x720        | 960x720   |
-| 1360x720        | 1360x768        | 1024x768  |
-| 1366x720        | 1366x768        | 1024x768  |
+| 1360x768        | 1360x768        | 1024x768  |
+| 1366x768        | 1366x768        | 1024x768  |
 | 1280x800        | 1280x800        | 1066x800  |
 | 1536x864        | 1536x864        | 1152x864  |
 | 1440x900        | 1440x900        | 1200x900  |

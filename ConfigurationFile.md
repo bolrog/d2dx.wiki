@@ -1,0 +1,43 @@
+Rather than give command-line options, many of the D2DX options can be given in a config file instead.
+
+The release zip contains an example config file (d2dx_defaults.cfg). To use it, copy it to the game folder and rename it "d2dx.cfg".
+
+The example config file itself contains documentation of the available options:
+
+```
+#
+# This is an example config file for D2DX. 
+#
+# If you don't like the default settings, you can edit this file, rename it to "d2dx.cfg"
+# and place it in the game folder.
+#
+
+#
+# Window options
+#
+[window]
+scale=1			# range 1-3, an integer scale factor for the window (in windowed mode)
+position=[-1,-1]	# if [-1,-1] the window will be centered, otherwise placed at the explicit position given here
+
+
+#
+# Experimental options
+#
+[experimental]
+testmop=false		# if true, enables "high fps" mode
+
+
+#
+# Opt-outs from default D2DX behavior
+#
+[optouts]
+noclipcursor=false	# if true, will not lock the mouse cursor to the game window
+nofpsfix=false		# if true, will not apply the basic fps fix (precludes high fps support)
+noresmod=false		# if true, will not apply the built-in D2HD resolution mod (precludes widescreen support)
+nowide=false		# if true, will not choose a widescreen resolution (if noresmod is true, this does nothing)
+nologo=false		# if true, will not display the D2DX logo on the title screen
+novsync=false		# if true, will not use vertical sync
+noaa=false		# if true, will not apply anti-aliasing to jagged edges
+nocompatmodefix=false	# if true, will not block the use of "Windows XP compatibility mode"
+notitlechange=false	# if true, will not change the window title text
+```

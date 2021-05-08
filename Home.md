@@ -2,7 +2,7 @@ Welcome to the D2DX documentation wiki.
 
 Table of contents:
 - [[Command-line options|CommandLineOptions]]
-- [[Configuration file|ConfigurationFile]]
+- [[Configuration File]]
 - [[Adapted Resolutions]]
 - [[Screenshots]]
 - [[Configurator API]]

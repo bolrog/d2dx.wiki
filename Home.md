@@ -13,3 +13,6 @@ Welcome to the D2DX documentation wiki.
 
 ## Media
 - [[Screenshots]]
+
+## More
+- [[Full Release History]]

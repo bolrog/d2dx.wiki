@@ -1,4 +1,4 @@
-Releases are numbered like major.minor.datecode. Starting from 0.91.324, the third number is three digits indicating month and day (MDD).
+Releases are numbered `major.minor.date`. The date is three digits, month and day (MDD).
 
 ### 0.99.508
   - Fix motion prediction of water splashes e.g. in Kurast Docks.

@@ -1,9 +1,15 @@
 Welcome to the D2DX documentation wiki.
 
-Table of contents:
+## Setting up D2DX
 - [[Command-line options|CommandLineOptions]]
 - [[Configuration File]]
+
+## Concepts and Features
 - [[In-game Resolutions]]
-- [[Screenshots]]
-- [[Configurator API]]
 - [[True high FPS rendering ("motion prediction")|Motion Prediction]]
+
+## Modding & Interop
+- [[Configurator API]]
+
+## Media
+- [[Screenshots]]

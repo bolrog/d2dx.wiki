@@ -1,4 +1,6 @@
-Releases are numbered `major.minor.date`. The date is three digits, month and day (MDD).
+Releases are numbered `major.minor.date`. 
+The date is three digits, month and day (MDD). 
+Multiple releases in a day get a letter appended at the end.
 
 ### 0.99.508
   - Fix motion prediction of water splashes e.g. in Kurast Docks.

@@ -5,7 +5,6 @@ Welcome to the D2DX documentation wiki.
 - [[Configuration File]]
 
 ## Concepts and Features
-- [[Introduction]]
 - [[In-game Resolutions]]
 - [[True high FPS rendering ("motion prediction")|Motion Prediction]]
 

@@ -14,13 +14,14 @@ The example config file itself contains general documentation of the available o
 
 [window]
 scale=1			# range 1-3, an integer scale factor for the window (in windowed mode)
-position=[1,1]		# if [-1,-1] the window will be centered, otherwise placed at the explicit position given here
+position=[-1,-1]	# if [-1,-1] the window will be centered, otherwise placed at the explicit position given here
 
 [game]
 size=[-1,-1]		# if [-1,-1] d2dx will decide a suitable game size, otherwise will use the size given here
 
 [experimental]
-testmop=true		# if true, enables "high fps" mode
+testmop=false		# if true, enables "high fps" mode
+
 
 #
 # Opt-outs from default D2DX behavior

@@ -1,8 +1,10 @@
-D2DX will, by default, use the built-in D2HD mod to adapt the game resolution to achieve **integer scaling** for the **sharpest visuals**.
+D2DX contains a mod that enables (for 1.12, 1.13c and 1.13d) custom in-game resolutions, beyond the 640x480 and 800x600 of the original game.
 
-**Note: This feature is currently only supported on game versions 1.12, 1.13c and 1.13d.**
+It will, by default, select an adapted resolution to achieve **integer scaling** for the **sharpest visuals**. This decision can be overridden by the user via the configuration file, if desired.
 
-The table below shows what in-game resolution will be used, both by default and with -dxnowide.
+## Default resolutions
+
+The table below shows the default in-game resolutions that D2DX will use.
 
 When choosing these resolutions, care was taken for them to:
 - Remain close to the default resolutions, without dipping below 480 in height.
@@ -39,3 +41,11 @@ I've tried to support all the common monitor resolutions. If yours is missing, o
 | 4320x2160       | 1440x720        | 960x720   |
 | 3200x2400       | 800x600         | 800x600   |
 | 3840x2400       | 960x600         | 800x600   |
+
+
+## User-specified resolution
+
+You can set a custom resolution by editing the "size" option under the "[game]" section in the https://github.com/bolrog/d2dx/wiki/ConfigurationFile.
+The maximum allowed size is your desktop size.
+
+It's not recommend to exceed ~720p (1280x720), as the game isn't built for high resolutions and may exhibit issues/bugs. 

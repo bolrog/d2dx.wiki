@@ -2,7 +2,7 @@ Rather than give command-line options, many of the D2DX options can be given in 
 
 The release zip contains an example config file (d2dx_defaults.cfg). To use it, copy it to the game folder and rename it "d2dx.cfg".
 
-The example config file itself contains documentation of the available options:
+The example config file itself contains general documentation of the available options:
 
 ```
 #
@@ -12,20 +12,15 @@ The example config file itself contains documentation of the available options:
 # and place it in the game folder.
 #
 
-#
-# Window options
-#
 [window]
 scale=1			# range 1-3, an integer scale factor for the window (in windowed mode)
-position=[-1,-1]	# if [-1,-1] the window will be centered, otherwise placed at the explicit position given here
+position=[1,1]		# if [-1,-1] the window will be centered, otherwise placed at the explicit position given here
 
+[game]
+size=[-1,-1]		# if [-1,-1] d2dx will decide a suitable game size, otherwise will use the size given here
 
-#
-# Experimental options
-#
 [experimental]
-testmop=false		# if true, enables "high fps" mode
-
+testmop=true		# if true, enables "high fps" mode
 
 #
 # Opt-outs from default D2DX behavior

@@ -1,4 +1,4 @@
-D2DX contains a mod that enables (for 1.12, 1.13c and 1.13d) custom in-game resolutions, beyond the 640x480 and 800x600 of the original game.
+D2DX contains a mod that enables (for 1.09d, 1.13c, 1.13d and 1.14d) custom in-game resolutions, beyond the 640x480 and 800x600 of the original game.
 
 It will, by default, select an adapted resolution to achieve **integer scaling** for the **sharpest visuals**. This decision can be overridden by the user via the configuration file, if desired.
 

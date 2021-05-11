@@ -2,6 +2,16 @@ Releases are numbered `major.minor.date`.
 The date is three digits, month and day (MDD). 
 Multiple releases in a day get a letter appended at the end.
 
+### 0.99.511
+  - Change resolution mod from D2HD to the newer SGD2FreeRes (both by Mir Drualga).
+    Custom resolutions now work in 1.09 and 1.14d, but (at this time) there is no support for 1.12. Let me know if this is a problem!
+  - Some performance optimizations.
+  - Remove sizing handles on the window (this was never intended).
+
+### 0.99.510
+  - Add the possibility to set a custom in-game resolution in d2dx.cfg. See the wiki for details.
+  - Remove special case for MedianXL Sigma (don't limit to 1024x768).
+
 ### 0.99.508
   - Fix motion prediction of water splashes e.g. in Kurast Docks.
 

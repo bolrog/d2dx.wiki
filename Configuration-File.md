@@ -13,8 +13,9 @@ The example config file itself contains general documentation of the available o
 #
 
 [window]
-scale=1			# range 1-3, an integer scale factor for the window (in windowed mode)
+scale=1			# range 1-3, an integer scale factor for the window
 position=[-1,-1]	# if [-1,-1] the window will be centered, otherwise placed at the explicit position given here
+frameless=false         # if true, the window frame (caption bar etc) will be removed
 
 [game]
 size=[-1,-1]		# if [-1,-1] d2dx will decide a suitable game size, otherwise will use the size given here
@@ -36,4 +37,5 @@ novsync=false		# if true, will not use vertical sync
 noaa=false		# if true, will not apply anti-aliasing to jagged edges
 nocompatmodefix=false	# if true, will not block the use of "Windows XP compatibility mode"
 notitlechange=false	# if true, will not change the window title text
+
 ```

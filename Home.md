@@ -16,4 +16,5 @@ Welcome to the D2DX documentation wiki.
 - [[Screenshots]]
 
 ## More
+- [[Donate]]
 - [[Full Release History]]

@@ -3,6 +3,7 @@ Welcome to the D2DX documentation wiki.
 ## Setting up D2DX
 - [[Command-line options|CommandLineOptions]]
 - [[Configuration File]]
+- [[Compatibility with other mods]]
 - [[Multiple Game Instances]]
 
 ## Concepts and Features

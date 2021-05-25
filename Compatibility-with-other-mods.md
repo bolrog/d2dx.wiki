@@ -10,6 +10,19 @@ Disable "BypassFPS" in basemod.ini (the CPU fix conflicts with D2DX):
 Enabled=0
 ```
 
+## PlugY
+
+### Launching with -3dfx fails for "isolated" PlugY install
+
+If you have installed PlugY in a separate folder and launch it like:
+```
+"D:\Games\Diablo II\Mod PlugY\PlugY.exe" -3dfx
+```
+You may encounter the following error:
+![](https://user-images.githubusercontent.com/44248915/119366927-c0835d80-bcb1-11eb-87d9-0d240624344e.png)
+
+To resolve this, ensure you have copied the D2DX *glide3x.dll* into the PlugY install folder as well ("Mod PlugY" in the above example).
+
 ## MedianXL
 
 ### MedianXL crashes on launch

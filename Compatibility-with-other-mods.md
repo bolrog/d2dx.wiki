@@ -28,3 +28,7 @@ D2DX can generally be used with PD2 by replacing the glide3x.dll, however the PD
 ### Project D2 won't launch
 
 Delete the D2HD.DLL in the D2 folder.
+
+### Multiplayer doesn't work
+
+It seems that PD2 needs to whitelist D2DX for use on their MP servers. You could ask them (nicely). :)

@@ -1,15 +1,5 @@
 This page contains info about compatibility with other D2 mods, and workarounds for getting D2DX to work with them.
 
-## BaseMod
-
-### The fps/movement is choppy and uneven
-
-Disable "BypassFPS" in basemod.ini (the CPU fix conflicts with D2DX):
-```
-[BypassFPS]
-Enabled=0
-```
-
 ## PlugY
 
 ### Launching with -3dfx fails for "isolated" PlugY install

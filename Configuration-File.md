@@ -1,6 +1,6 @@
 Rather than give command-line options, many of the D2DX options can be given in a config file instead.
 
-The release zip contains an example config file (d2dx_defaults.cfg). To use it, copy it to the game folder and rename it "d2dx.cfg".
+The release zip contains an example config file (d2dx_defaults.cfg). To use it, copy it to the game folder **and rename it** to "d2dx.cfg".
 
 The example config file itself contains general documentation of the available options:
 

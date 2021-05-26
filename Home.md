@@ -1,8 +1,11 @@
 Welcome to the D2DX documentation wiki.
 
-## Setting up D2DX
+## Setup
+- [[Installing]]
 - [[Command-line options|CommandLineOptions]]
 - [[Configuration File]]
+
+## Troubleshooting
 - [[Compatibility with other mods]]
 - [[Multiple Game Instances]]
 
@@ -17,5 +20,4 @@ Welcome to the D2DX documentation wiki.
 - [[Screenshots]]
 
 ## More
-- [[Donate]]
 - [[Full Release History]]

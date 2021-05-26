@@ -1,0 +1,3 @@
+- Unpack **d2dx.zip**.
+- Copy **glide3x.dll** into your game folder (e.g. "C:\Games\Diablo II\"). 
+- Run the game with the -3dfx command line option.

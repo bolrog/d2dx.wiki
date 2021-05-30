@@ -12,7 +12,7 @@ Welcome to the D2DX documentation wiki.
 ## Concepts and Features
 - [[In-game Resolutions]]
 - [[True high FPS rendering ("motion prediction")|Motion Prediction]]
-- [[Scaling]]
+- [[Filtering]]
 
 ## Modding & Interop
 - [[Configurator API]]

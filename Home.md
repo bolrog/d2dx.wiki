@@ -6,6 +6,7 @@ Welcome to the D2DX documentation wiki.
 - [[Configuration File]]
 
 ## Troubleshooting
+- [[Windows 7]]
 - [[Compatibility with other mods]]
 - [[Multiple Game Instances]]
 
